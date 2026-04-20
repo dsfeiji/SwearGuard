@@ -1,0 +1,24 @@
+package com.example.swearguard.skill;
+
+public enum SkillEffect {
+    HEAL,
+    DAMAGE,
+    SPEED_BOOST,
+    SLOW,
+    JUMP_BOOST,
+    TELEPORT_FORWARD,
+    LIGHTNING_STRIKE,
+    FIREBALL,
+    EXPLOSION,
+    SHIELD,
+    INVISIBILITY,
+    FIRE_RESISTANCE,
+    WATER_BREATHING,
+    NIGHT_VISION,
+    GLOWING,
+    LEVITATION,
+    SATURATION,
+    RESISTANCE,
+    ABSORPTION,
+    RESPAWN
+}

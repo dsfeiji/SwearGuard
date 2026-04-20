@@ -1,0 +1,28 @@
+name: SwearGuard
+version: 1.0.0
+main: com.example.swearguard.SwearGuardPlugin
+api-version: "1.21"
+author: 33574
+description: Voice chat moderation plugin with Tingwu transcription and automatic punishments.
+depend:
+  - voicechat
+commands:
+  swearguardtest:
+    description: Trigger the punishment flow for yourself or another player.
+    usage: /swearguardtest [player]
+    permission: swearguard.command.test
+  skill:
+    description: Skill system commands.
+    usage: /skill <list|cooldown|unlock|info>
+    permission: swearguard.command.skill
+  reviveself:
+    description: Testing command to self-revive when downed.
+    usage: /reviveself
+    permission: swearguard.command.reviveself
+permissions:
+  swearguard.command.test:
+    default: op
+  swearguard.command.skill:
+    default: true
+  swearguard.command.reviveself:
+    default: op

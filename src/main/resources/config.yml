@@ -1,0 +1,187 @@
+punishment:
+  damage: 8.0
+  voice-activity-cooldown-ms: 1000
+  punish-on-any-voice-activity: false
+
+moderation:
+  forbidden-words:
+    - "操"
+    - "草"
+    - "骂人"
+    - "傻逼"
+    - "傻b"
+    - "傻"
+    - "煞笔"
+    - "sb"
+    - "沙比"
+    - "滚x"
+    - "废物"
+    - "蠢货"
+    - "智障"
+    - "字障"
+    - "去死"
+    - "滚蛋"
+    - "你妈"
+    - "妈的"
+    - "他妈"
+    - "我的妈"
+    - "他妈的"
+    - "操你妈"
+    - "草你妈"
+
+tingwu:
+  api-key: ""
+  app-id: ""
+  model: "tingwu-meeting-realtime"
+
+# 技能系统配置
+# 技能通过喊出口令来释放
+skills:
+  heal:
+    phrases:
+      - "治疗"
+      - "回血"
+      - "加血"
+      - "奶我"
+    cooldown: 10s
+    effect: HEAL
+    params:
+      amount: 8.0
+    default-unlocked: true
+
+  speed:
+    phrases:
+      - "加速"
+      - "快跑"
+      - "速度"
+    cooldown: 15s
+    effect: SPEED_BOOST
+    params:
+      duration: 10
+      amplifier: 1
+    default-unlocked: true
+
+  jump:
+    phrases:
+      - "跳跃"
+      - "跳高"
+      - "蹦"
+    cooldown: 15s
+    effect: JUMP_BOOST
+    params:
+      duration: 10
+      amplifier: 1
+    default-unlocked: true
+
+  fireball:
+    phrases:
+      - "火球"
+      - "发射火球"
+      - "火球术"
+    cooldown: 5s
+    effect: FIREBALL
+    params:
+      speed: 2.4
+      power: 5.0
+      damage: 16.0
+      radius: 6.0
+      breakBlocks: true
+    default-unlocked: true
+
+  lightning:
+    phrases:
+      - "雷击"
+      - "闪电"
+      - "劈"
+      - "雷"
+    cooldown: 20s
+    effect: LIGHTNING_STRIKE
+    params:
+      range: 30
+      damage: 16.0
+      radius: 5.0
+      power: 3.5
+      breakBlocks: true
+    default-unlocked: false
+
+  teleport:
+    phrases:
+      - "传送"
+      - "瞬移"
+      - " teleport"
+    cooldown: 10s
+    effect: TELEPORT_FORWARD
+    params:
+      distance: 15
+    default-unlocked: false
+
+  explosion:
+    phrases:
+      - "爆炸"
+      - "引爆"
+      - "轰炸"
+    cooldown: 30s
+    effect: EXPLOSION
+    params:
+      power: 4.0
+      range: 7.0
+      damage: 16.0
+      breakBlocks: true
+    default-unlocked: false
+
+  shield:
+    phrases:
+      - "护盾"
+      - "防御"
+      - "盾"
+    cooldown: 20s
+    effect: ABSORPTION
+    params:
+      duration: 15
+      amplifier: 2
+    default-unlocked: false
+
+  invisible:
+    phrases:
+      - "隐身"
+      - "消失"
+      - "隐藏"
+    cooldown: 30s
+    effect: INVISIBILITY
+    params:
+      duration: 15
+      amplifier: 1
+    default-unlocked: false
+
+  resistance:
+    phrases:
+      - "抗性"
+      - "防御"
+      - "护甲"
+    cooldown: 20s
+    effect: RESISTANCE
+    params:
+      duration: 15
+      amplifier: 1
+    default-unlocked: false
+
+# 复活技能 - 死亡后必须使用此技能复活
+  respawn:
+    phrases:
+      - "复活"
+      - "复活自己"
+      - "respawn"
+      - "重生"
+    cooldown: 5s
+    effect: RESPAWN
+    params: {}
+    default-unlocked: true
+
+# 击杀相关配置
+kill-reward:
+  kills-per-skill: 15
+  notify-progress: true
+
+# 复活系统配置
+respawn:
+  max-respawns: 2  # 最大复活次数

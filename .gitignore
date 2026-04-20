@@ -1,0 +1,6 @@
+target/
+.idea/
+plugins/
+master-e1860/
+*.jar
+*.iml
